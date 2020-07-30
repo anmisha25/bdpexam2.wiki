@@ -27,4 +27,8 @@ We have created a data frame as df1 for world cup matches dataset.
 ![](https://github.com/anmisha25/bdpexam2/blob/master/ss12.PNG)
 10)The 10th one is about selecting Home Team Name as Country and count of Home Team Goals as no of times from world cup matches.
 ![](https://github.com/anmisha25/bdpexam2/blob/master/ss13.PNG)
- 
+
+
+ [sowmya reddy](https://github.com/sowmyareddy14/BDP-EXAM-2/wiki/Exam-2)
+[ravindra reddy](https://github.com/chravi414/BDP/wiki/Exam-2)
+[pranathi nalluri](https://github.com/Pranathi-07/BDP-ICP1/wiki/Exam2)
